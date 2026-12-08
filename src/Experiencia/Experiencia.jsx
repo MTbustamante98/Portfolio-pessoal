@@ -66,6 +66,21 @@ const Experiencia = () => {
             <li className="skillsList">UX Design</li>
           </GeneralList>
         </PersonalInformation>
+        <PersonalInformation
+          year="2024-25"
+          title="IP Address Tracker"
+          role="Desafio Frontend Mentor"
+          description="Aplicação que consome API REST (geo.ipify.org) e exibe 
+          localização no mapa. JavaScript, TypeScript, CSS."
+        >
+          <GeneralList>
+            <li className="skillsList">HTML</li>
+            <li className="skillsList">CSS</li>
+            <li className="skillsList">JavaScript</li>
+            <li className="skillsList">UI Design</li>
+            <li className="skillsList">UX Design</li>
+          </GeneralList>
+        </PersonalInformation>
       </div>
     </section>
   );
